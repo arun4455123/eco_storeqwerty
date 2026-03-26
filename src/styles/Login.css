@@ -1,0 +1,108 @@
+/* =========================
+   PAGE BACKGROUND
+========================= */
+
+.login-page{
+  block-size:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  background:linear-gradient(to right,#A8E6A3,#4CAF50);
+  font-family:Arial, Helvetica, sans-serif;
+}
+
+/* =========================
+   LOGIN CARD
+========================= */
+
+.login-container{
+  inline-size:360px;
+  background:white;
+  padding:40px;
+  border-radius:12px;
+  box-shadow:0 8px 25px rgba(0,0,0,0.2);
+  text-align:center;
+}
+
+/* =========================
+   TITLE
+========================= */
+
+.login-title{
+  font-size:28px;
+  color:#1B5E20;
+  margin-block-end:25px;
+}
+
+/* =========================
+   INPUT FIELDS
+========================= */
+
+.login-input{
+  inline-size:100%;
+  padding:12px;
+  margin:12px 0;
+  border:1px solid #BDBDBD;
+  border-radius:6px;
+  font-size:14px;
+  outline:none;
+  transition:0.3s;
+}
+
+.login-input:focus{
+  border-color:#2E7D32;
+  box-shadow:0 0 5px rgba(46,125,50,0.4);
+}
+
+/* =========================
+   LOGIN BUTTON
+========================= */
+
+.login-button{
+  inline-size:100%;
+  padding:12px;
+  margin-block-start:15px;
+  background:#2E7D32;
+  color:white;
+  border:none;
+  border-radius:6px;
+  font-size:16px;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+.login-button:hover{
+  background:#1B5E20;
+}
+
+/* =========================
+   EXTRA LINKS
+========================= */
+
+.login-links{
+  margin-block-start:15px;
+  font-size:14px;
+}
+
+.login-links a{
+  text-decoration:none;
+  color:#2E7D32;
+  font-weight:500;
+}
+
+.login-links a:hover{
+  text-decoration:underline;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media(max-width:480px){
+
+  .login-container{
+    inline-size:90%;
+    padding:30px;
+  }
+
+}
